@@ -1,0 +1,5 @@
+Hi guys i am learning python programmings basics
+
+Learning python is not easy for beginner
+
+I am trying to learn data science using python
